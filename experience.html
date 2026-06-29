@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hemang Jain | Experience</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <!-- ── NAVBAR ──────────────────────────────────── -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Hemang Jain</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+            <li class="nav-item"><a class="nav-link active" href="experience.html">Experience</a></li>
+            <li class="nav-item ms-lg-2">
+              <button id="darkModeToggle" class="btn" aria-label="Toggle dark mode">
+                <i class="fas fa-moon fa-sm"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container mt-5">
+
+      <!-- ── WORK EXPERIENCE ─────────────────────────── -->
+      <section id="work" class="mb-5">
+        <h2>Experience</h2>
+
+        <!-- BharatGen -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/bharatgen.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="BharatGen"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/f1f5f9/64748b?text=BG&font=montserrat';"
+              />
+              <div>
+                <div class="role">Research Intern</div>
+                <div class="company">BharatGen</div>
+                <div class="period mt-1">December 2025 – April 2026</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">M4Grounder</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Built a scalable data engine generating QA pairs with exact evidence statements from multi-page documents; integrated HiSAM to extract page layouts and produce precise spatial bounding boxes for ground-truth training data.</li>
+              <li>Augmented Qwen3 architecture with a SAM module and page decoder for end-to-end multi-page, multi-span grounding and question answering.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SPAR -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/spar.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="SPAR"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/ede9fe/4c1d95?text=SPAR&font=montserrat';"
+              />
+              <div>
+                <div class="role">Research Fellow</div>
+                <div class="company">SPAR</div>
+                <div class="period mt-1">February 2026 - June 2026</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">Feature Resolved Attention</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Dmitry Manning-Coe</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Built a decomposition framework providing a feature-level, mono-semantic basis to interpret and intervene on attention-layer computations.</li>
+              <li>Achieved Pareto-dominant steering that perfectly suppressed sleeper agent behavior and delivered 40% greater control over Emergent Misalignment compared to conventional interventions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- AlphaGrep -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/alphagrep.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="AlphaGrep"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/fef9c3/713f12?text=AG&font=montserrat';"
+              />
+              <div>
+                <div class="role">Quantitative Researcher</div>
+                <div class="company">AlphaGrep Quantitative Research Lab</div>
+                <div class="period mt-1">July 2025 - December 2025</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">Alpha-Agents</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentors: Hemang Mandalia, Prof. Ponnurangam Kumaraguru</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Architected a multi-agent LangChain system with role-specialized agents (researcher, coder, validator) and RAG-augmented context, enabling autonomous generation and iterative evaluation of quantitative alpha expressions.</li>
+              <li>Implemented a closed-loop feedback mechanism between LLM agents and a backtesting environment, allowing systematic refinement of trading signals across diverse strategy families with low correlation to live strategies.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Uber -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/uber.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="Uber"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/000000/ffffff?text=Uber&font=montserrat';"
+              />
+              <div>
+                <div class="role">Software Engineer Intern</div>
+                <div class="company">Uber</div>
+                <div class="period mt-1">May 2025 – July 2025</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">Project Promise</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Designed and built a dynamic contract generation service ensuring microservices adapt smoothly as use cases evolve; automated collection of real-world use cases to guarantee contract-aware integration across backend services.</li>
+              <li>Shipped the framework to production and <strong>secured a return full-time offer</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Microsoft Research -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/microsoft.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="Microsoft Research"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/dbeafe/1e3a8a?text=MSR&font=montserrat';"
+              />
+              <div>
+                <div class="role">Visiting Researcher</div>
+                <div class="company">Microsoft Research, India</div>
+                <div class="period mt-1">January 2025 – June 2025</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">TAMAS</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Tanuja Ganu</span>
+
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Curated a benchmark to evaluate robustness of multi-agent LLM systems under adversarial attacks across varied orchestration configurations.</li>
+              <li>Identified vulnerabilities from coordination-based attacks and analyzed trade-offs between security and task completeness across models in multi-agent settings.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SERC -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/serc.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="SERC"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/e0f2fe/0c4a6e?text=SERC&font=montserrat';"
+              />
+              <div>
+                <div class="role">Undergraduate Researcher</div>
+                <div class="company">Software Engineering Research Center (SERC), IIIT-Hyderabad</div>
+                <div class="period mt-1">January 2025 – December 2025</div>
+                <!-- <small class="text-muted"></small> -->
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">CALM</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Prof. Karthik Vaidhyanathan</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Designed a self-adaptive MAPE-K loop to dynamically route user queries across a fleet of domain-specialized SLMs with intelligent request scheduling and memory caching.</li>
+              <li>Reduced overall latency by 40% and energy consumption by 50% while preserving domain-specific task performance compared to single-LLM baselines. Published at SEAMS 2026.</li>
+            </ul>
+            <span class="project-name"><br>CLEAR</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Prof. Karthik Vaidhyanathan</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Developed a three-stage energy assessment pipeline to bypass temporal granularity mismatch using repeated sampling; conducted fine-grained analysis of individual transformer components across model families.</li>
+              <li>Isolated the impact of batch size, KV cache, optimizations, and hidden dimensions on energy consumption across 15 models.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Precog Lab -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/precog.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="Precog Lab"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/fce7f3/831843?text=PCG&font=montserrat';"
+              />
+              <div>
+                <div class="role">Undergraduate Researcher</div>
+                <div class="company">Precog Lab, IIIT-Hyderabad</div>
+                <div class="period mt-1">April 2024 – June 2026</div>
+                <!-- <small class="text-muted">Mentor: Prof. Ponnurangam Kumaraguru</small> -->
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">JUST KIDDIN' <span class="text-muted fw-normal" style="font-size:0.85rem;">· Mentors: Prof. Ugur Kursuncu, Prof. Ponnurangam Kumaraguru</span></span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Built a neurosymbolic framework combining implicit contextual knowledge distilled from larger VLMs with explicit relational semantics from Knowledge Graphs for hate meme detection.</li>
+              <li>Achieved SOTA on HatefulMemes (+10.6% F1) and HarMeme (+6.3% F1) benchmarks. Published at ACL Findings 2025.</li>
+            </ul>
+            <span class="project-name d-block mt-3">COBIAS <span class="text-muted fw-normal" style="font-size:0.85rem;">· Mentors: Prof. Manas Gaur, Prof. Ponnurangam Kumaraguru</span></span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Co-developed a testing framework evaluating how contextual variations alter LLM alignment with biased statements; augmented 2,291 benchmark statements to map variance in model behavior.</li>
+              <li>Proved context-free datasets inadequately capture true model bias; demonstrated high alignment with human judgment on contextual reliability. Published at Web Science 2025.</li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ── RESEARCH EXPERIENCE ─────────────────────── -->
+      <!-- <section id="research" class="mb-5">
+        <h2>Research Experience</h2> -->
+
+        <!-- FRA @ SPAR -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Feature Resolved Attention</div>
+              <div class="company">SPAR</div>
+              <small class="text-muted">Mentor: Dmitry Manning-Coe</small>
+            </div>
+            <span class="period align-self-start">2026</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            Built a decomposition framework providing a feature-level, mono-semantic basis to interpret and intervene
+            on attention-layer computations. Utilized FRA to achieve Pareto-dominant steering that perfectly suppressed
+            sleeper agent behavior and delivered <strong>40% greater control over Emergent Misalignment</strong>
+            compared to conventional interventions.
+          </p>
+        </div> -->
+
+        <!-- think-tool -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">&langle;think&rangle; – &langle;tool&rangle; Interaction Analysis</div>
+              <div class="company">Precog Lab, IIIT-Hyderabad</div>
+              <small class="text-muted">Mentor: Prof. Ponnurangam Kumaraguru &nbsp;&middot;&nbsp; <em>Work in Progress</em></small>
+            </div>
+            <span class="period align-self-start">2026</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            Identified key inflection points in reasoning traces that shift models away from tool usage.
+            Discovered three functional heads: <em>Receiver</em> (drives tool routing), <em>Bridge</em>
+            (maps reasoning to tool inputs), and <em>Integration Heads</em> (blends tool outputs with prior context).
+          </p>
+        </div> -->
+
+        <!-- Subliminal Learning -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Subliminal Learning in VLMs</div>
+              <div class="company">Precog Lab, IIIT-Hyderabad</div>
+              <small class="text-muted">Mentor: Prof. Ponnurangam Kumaraguru &nbsp;&middot;&nbsp; <em>Work in Progress</em></small>
+            </div>
+            <span class="period align-self-start">2026</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            Designing a student-teacher distillation pipeline to investigate if a student VLM can implicitly absorb
+            behavioral personas from visual context alone. Mechanistically investigating whether attention layers map
+            visual embeddings into an isolated subspace, failing to causally shift downstream linguistic token-routing circuits.
+          </p>
+        </div> -->
+
+        <!-- AlphaGrep -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Alpha Generation with Agentic Systems</div>
+              <div class="company">AlphaGrep Quantitative Research Lab</div>
+              <small class="text-muted">Mentors: Hemang Mandalia, Prof. Ponnurangam Kumaraguru</small>
+            </div>
+            <span class="period align-self-start">2025 – 2026</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            <em>Alpha-Agents</em>: Built a multi-agent LangChain framework with RAG to automate quantitative strategy
+            and alpha expression generation. Feedback loop between LLM agents and backtesting environment discovered
+            alphas achieving a <strong>2.37 Sharpe, 1.8 IR, &lt;5% drawdown</strong>, with low (&lt;0.6) correlation
+            with live strategies.
+          </p>
+        </div> -->
+
+        <!-- CALM @ SERC -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Self-Adaptive Approach for LM Systems</div>
+              <div class="company">Software Engineering Research Center, IIIT-Hyderabad</div>
+              <small class="text-muted">Mentor: Prof. Karthik Vaidhyanathan</small>
+            </div>
+            <span class="period align-self-start">2025</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            <em>CALM</em>: Designed a self-adaptive MAPE-K loop to dynamically route user queries across domain-specialized
+            SLMs with intelligent request scheduling and memory caching. Reduced latency by <strong>40%</strong> and
+            energy consumption by <strong>50%</strong> while preserving domain-specific task performance.
+            Published at SEAMS 2026.
+          </p>
+        </div> -->
+
+        <!-- CLEAR @ SERC -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Energy Analysis in Transformers</div>
+              <div class="company">Software Engineering Research Center, IIIT-Hyderabad</div>
+              <small class="text-muted">Mentor: Prof. Karthik Vaidhyanathan</small>
+            </div>
+            <span class="period align-self-start">2025</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            <em>CLEAR</em>: Developed a three-stage energy assessment pipeline bypassing temporal granularity mismatch
+            via repeated sampling. Conducted fine-grained energy analysis across 15 models, isolating the impact of
+            batch size, KV cache, and hidden dimensions.
+          </p>
+        </div> -->
+
+        <!-- HateMeme @ Precog x GSU -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">HateMeme Detection</div>
+              <div class="company">Precog Lab &times; Georgia State University</div>
+              <small class="text-muted">Mentors: Prof. Ugur Kursuncu, Prof. Ponnurangam Kumaraguru</small>
+            </div>
+            <span class="period align-self-start">2024 – 2025</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            <em>JUST KIDDIN'</em>: Achieved SOTA toxicity detection using compact VLMs in a neurosymbolic framework
+            combining implicit knowledge distilled from larger VLMs with explicit relational semantics from Knowledge Graphs.
+            Outperformed baselines on HatefulMemes (<strong>+10.6% F1</strong>) and HarMeme (<strong>+6.3% F1</strong>).
+          </p>
+        </div> -->
+
+        <!-- COBIAS @ Precog x UMBC -->
+        <!-- <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap gap-1">
+            <div>
+              <div class="role">Contextual Bias in LLMs</div>
+              <div class="company">Precog Lab &times; UMBC</div>
+              <small class="text-muted">Mentors: Prof. Manas Gaur, Prof. Ponnurangam Kumaraguru</small>
+            </div>
+            <span class="period align-self-start">2024</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            <em>COBIAS</em>: Co-developed a testing framework evaluating how contextual variations alter LLM alignment
+            with biased statements. Augmented 2,291 benchmark statements, proving context-free datasets inadequately
+            capture true model bias. Demonstrated high alignment with human judgment on contextual reliability.
+          </p>
+        </div>
+      </section> -->
+
+      <!-- ── TEACHING ─────────────────────────────────── -->
+      <section id="teaching" class="mb-5">
+        <h2>Teaching</h2>
+
+        <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap">
+            <div>
+              <div class="role">Teaching Assistant — Responsible and Safe AI Systems</div>
+              <small class="text-muted">IIIT-Hyderabad</small>
+            </div>
+            <span class="period align-self-start">Spring 2026</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            Mentored 5 teams of 4–5 students on semester-wide projects spanning Vision Language Action Models, Agents,
+            and Multi-modal Interpretability. Delivered tutorials on Transformers, Training, RLHF, Probing, and Agents.
+          </p>
+        </div>
+
+        <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap">
+            <div>
+              <div class="role">Teaching Assistant — Algorithm Analysis and Design</div>
+              <small class="text-muted">IIIT-Hyderabad</small>
+            </div>
+            <span class="period align-self-start">Monsoon 2025</span>
+          </div>
+          <p class="mt-2 mb-0" style="font-size:0.95rem;">
+            Mentored 6 teams of 5 students on semester-wide projects spanning Graph Colouring, Convex Hull, and
+            Heuristic Search Algorithms. Took tutorials on Dynamic Programming, Complexity Theory, and Graphs.
+          </p>
+        </div>
+
+        <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap">
+            <div>
+              <div class="role">Teaching Assistant — Data &amp; Applications &middot; Computer System Organisation</div>
+              <small class="text-muted">IIIT-Hyderabad</small>
+            </div>
+            <span class="period align-self-start">Monsoon 2024 &amp; Spring 2025</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── PROJECTS ─────────────────────────────────── -->
+      <!-- <section id="projects" class="mb-5">
+        <h2>Projects</h2>
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <div class="d-flex justify-content-between">
+                <strong>Custom Linux Shell</strong>
+                <div class="d-flex gap-1">
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">Linux</span>
+                </div>
+              </div>
+              <p class="mt-2 mb-2" style="font-size:0.9rem;">
+                Custom bash implementation in C supporting system calls, piping, networking routines, and custom commands.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Code</a>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <div class="d-flex justify-content-between">
+                <strong>Network File System</strong>
+                <div class="d-flex gap-1">
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">TCP</span>
+                </div>
+              </div>
+              <p class="mt-2 mb-2" style="font-size:0.9rem;">
+                Distributed file system from scratch with concurrency, TCP protocols, persistence, and a gateway-server model.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Code</a>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <div class="d-flex justify-content-between">
+                <strong>Catch Me If You Can</strong>
+                <div class="d-flex gap-1">
+                  <span class="skill-tag">PyTorch</span>
+                  <span class="skill-tag">TransformerLens</span>
+                </div>
+              </div>
+              <p class="mt-2 mb-2" style="font-size:0.9rem;">
+                Causal tracing across transformer layers to analyze how models process fabricated evidence. Identified
+                mid-to-late MLP "decay zones" for targeted interpretability interventions.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Code</a>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <div class="d-flex justify-content-between">
+                <strong>PEAD ChatBot</strong>
+                <div class="d-flex gap-1">
+                  <span class="skill-tag">TypeScript</span>
+                  <span class="skill-tag">FAISS</span>
+                  <span class="skill-tag">Next.js</span>
+                </div>
+              </div>
+              <p class="mt-2 mb-2" style="font-size:0.9rem;">
+                Full-stack RAG-based research chatbot for Post-Earnings-Announcement Drift literature with
+                context-aware, citation-backed responses via semantic retrieval and LLM integration.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Code</a>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <strong>LUMOS</strong>
+              <p class="mt-2 mb-0" style="font-size:0.9rem;">
+                Low-code interactive tool for building and deploying Multi-Agent Systems using CrewAI and Magentic-One,
+                designed around LUMOS Definition Language for seamless framework adaptation.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="experience-card h-100">
+              <div class="d-flex justify-content-between">
+                <strong>Modified RSS Reader</strong>
+                <div class="d-flex gap-1">
+                  <span class="skill-tag">Java</span>
+                  <span class="skill-tag">React</span>
+                </div>
+              </div>
+              <p class="mt-2 mb-0" style="font-size:0.9rem;">
+                Refactored existing RSS reader to reduce cyclomatic complexity and migrated from monolithic to
+                service-oriented architecture using software design patterns.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section> -->
+
+      <!-- ── SKILLS ───────────────────────────────────── -->
+      <!-- <section id="skills" class="mb-5">
+        <h2>Technical Skills</h2>
+        <div class="experience-card">
+          <div class="mb-3">
+            <strong class="d-block mb-2">Programming</strong>
+            <span class="skill-tag">Python</span><span class="skill-tag">C</span><span class="skill-tag">C++</span>
+            <span class="skill-tag">Java</span><span class="skill-tag">JavaScript</span><span class="skill-tag">Go</span>
+            <span class="skill-tag">TypeScript</span><span class="skill-tag">SQL</span><span class="skill-tag">R</span>
+            <span class="skill-tag">Dart</span>
+          </div>
+          <div class="mb-3">
+            <strong class="d-block mb-2">Machine Learning</strong>
+            <span class="skill-tag">PyTorch</span><span class="skill-tag">HuggingFace</span>
+            <span class="skill-tag">ScikitLearn</span><span class="skill-tag">WandB</span>
+            <span class="skill-tag">PyTorch-Geometric</span><span class="skill-tag">TorchVision</span>
+          </div>
+          <div class="mb-3">
+            <strong class="d-block mb-2">Web &amp; Systems</strong>
+            <span class="skill-tag">ReactJS</span><span class="skill-tag">Next.js</span>
+            <span class="skill-tag">NodeJS</span><span class="skill-tag">ExpressJS</span>
+            <span class="skill-tag">MongoDB</span><span class="skill-tag">Flutter</span>
+            <span class="skill-tag">Flask</span><span class="skill-tag">D3.js</span>
+            <span class="skill-tag">RESTful APIs</span><span class="skill-tag">DevOps</span>
+            <span class="skill-tag">MS Azure</span>
+          </div>
+          <div>
+            <strong class="d-block mb-2">Competitive Programming</strong>
+            <span class="skill-tag">Codeforces Specialist (Rating: 1503)</span>
+            <span class="skill-tag">LeetCode</span>
+          </div>
+        </div>
+      </section> -->
+
+    </main>
+
+    <footer class="text-center py-3">
+      <div class="container">
+        <p class="mb-0">&copy; 2026 Hemang Jain &nbsp;&middot;&nbsp; Updated June 2026</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
