@@ -39,28 +39,29 @@
       <section id="work" class="mb-5">
         <h2>Experience</h2>
 
-        <!-- BharatGen -->
+        <!-- Uber (full-time) -->
         <div class="experience-card">
           <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
             <div class="d-flex align-items-start gap-3">
               <img
-                src="assets/images/bharatgen.png"
+                src="assets/images/uber.png"
                 class="company-logo flex-shrink-0 mt-1"
-                alt="BharatGen"
-                onerror="this.onerror=null; this.src='https://placehold.co/52x52/f1f5f9/64748b?text=BG&font=montserrat';"
+                alt="Uber"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/000000/ffffff?text=Uber&font=montserrat';"
               />
               <div>
-                <div class="role">Research Intern</div>
-                <div class="company">BharatGen</div>
-                <div class="period mt-1">December 2025 – April 2026</div>
+                <div class="role">Software Engineer (Full-time)</div>
+                <div class="company"><a href="https://eng.uber.com" target="_blank">Uber</a></div>
+                <div class="period mt-1">July 2026 – Present</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
-            <span class="project-name">M4Grounder</span>
+            <span class="project-name">Tax Calculation &amp; Profiles</span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Built a scalable data engine generating QA pairs with exact evidence statements from multi-page documents; integrated HiSAM to extract page layouts and produce precise spatial bounding boxes for ground-truth training data.</li>
-              <li>Augmented Qwen3 architecture with a SAM module and page decoder for end-to-end multi-page, multi-span grounding and question answering.</li>
+              <li>Engineered high-reliability flows to onboard Finland couriers and fetch tax rates, integrated an effective-date opt-in feature for US tax reports, and enabled future-dated profiles for tax card fetch.</li>
+              <li>Supported migration of high-throughput, read-heavy storage from Schemaless and MySQL to Docstore, cutting P50/P99 latency by 70% for earner-profile fetch in a business-critical fare calculation flow.</li>
+              <li>Spearheaded tenancy-based Docstore isolation across development, staging, and production to ensure PII compliance; enabled real-time traffic capture and replay for testing end-to-end flows.</li>
             </ul>
           </div>
         </div>
@@ -77,17 +78,45 @@
               />
               <div>
                 <div class="role">Research Fellow</div>
-                <div class="company">SPAR</div>
-                <div class="period mt-1">February 2026 - June 2026</div>
+                <div class="company"><a href="https://sparai.org/" target="_blank">Supervised Program for Alignment Research (SPAR)</a></div>
+                <div class="period mt-1">February 2026 – June 2026</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
             <span class="project-name">Feature Resolved Attention</span>
-            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Dmitry Manning-Coe</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Dmitry Manning-Coe · <a href="https://openreview.net/forum?id=YCJoDWuaOv" target="_blank">Paper</a> · <a href="https://openreview.net/forum?id=qXsKQgD1FV" target="_blank">Workshop Version</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Built a decomposition framework providing a feature-level, mono-semantic basis to interpret and intervene on attention-layer computations.</li>
-              <li>Achieved Pareto-dominant steering that perfectly suppressed sleeper agent behavior and delivered 40% greater control over Emergent Misalignment compared to conventional interventions.</li>
+              <li>Contributed to a decomposition framework providing a feature-level, mono-semantic basis to interpret and intervene on attention-layer computations. Accepted at ICLR 2027; earlier version at the ICML 2026 Mechanistic Interpretability Workshop.</li>
+              <li>Achieved Pareto-dominant steering that perfectly suppressed sleeper agent behavior and delivered 40% greater control over emergent misalignment compared to conventional interventions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- BharatGen -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="assets/images/bharatgen.png"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="BharatGen"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/f1f5f9/64748b?text=BG&font=montserrat';"
+              />
+              <div>
+                <div class="role">Research Associate</div>
+                <div class="company"><a href="https://bharatgen.com/" target="_blank">BharatGen</a></div>
+                <div class="period mt-1">December 2025 – April 2026</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">M4Grounder</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Vision Team</span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Architected a scalable data engine generating QA pairs with verbatim evidence from multi-page documents, using HiSAM page layouts to produce precise ground-truth bounding boxes.</li>
+              <li>Augmented Qwen3 with a SAM module and page decoder, trained end-to-end for multi-page, multi-span document grounding and question answering.</li>
+              <li>Developed a data curation pipeline creating document–OCR pairs that preserve exact page format, layout, and semantic order for VLM vision-tower pretraining, combined with VLM-based annotation and verification.</li>
             </ul>
           </div>
         </div>
@@ -103,23 +132,23 @@
                 onerror="this.onerror=null; this.src='https://placehold.co/52x52/fef9c3/713f12?text=AG&font=montserrat';"
               />
               <div>
-                <div class="role">Quantitative Researcher</div>
-                <div class="company">AlphaGrep Quantitative Research Lab</div>
-                <div class="period mt-1">July 2025 - December 2025</div>
+                <div class="role">Student Researcher</div>
+                <div class="company"><a href="https://www.alpha-grep.com/" target="_blank">AlphaGrep Quantitative Research Lab, IIIT-Hyderabad</a></div>
+                <div class="period mt-1">July 2025 – December 2025</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
             <span class="project-name">Alpha-Agents</span>
-            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentors: Hemang Mandalia, Prof. Ponnurangam Kumaraguru</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentors: Hemang Mandalia, <a href="https://www.iiit.ac.in/faculty/ponnurangam-kumaraguru/" target="_blank">Prof. Ponnurangam Kumaraguru</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Architected a multi-agent LangChain system with role-specialized agents (researcher, coder, validator) and RAG-augmented context, enabling autonomous generation and iterative evaluation of quantitative alpha expressions.</li>
-              <li>Implemented a closed-loop feedback mechanism between LLM agents and a backtesting environment, allowing systematic refinement of trading signals across diverse strategy families with low correlation to live strategies.</li>
+              <li>Built a multi-agent system that turns raw ideas and documents into trade signals, designs alpha expressions, and backtests them; a feedback loop refines the expressions on metrics such as Sharpe, drawdown, and signal correlation.</li>
+              <li>Compared tree-based models (Random Forest, XGBoost) with deep learning methods (MLP, RNN, Transformer) on mid-frequency data using a dollar-neutral strategy and walk-forward validation. Tree-based models proved more robust on noisy, limited data, while deep learning models better captured temporal patterns.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Uber -->
+        <!-- Uber (internship) -->
         <div class="experience-card">
           <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
             <div class="d-flex align-items-start gap-3">
@@ -130,16 +159,18 @@
                 onerror="this.onerror=null; this.src='https://placehold.co/52x52/000000/ffffff?text=Uber&font=montserrat';"
               />
               <div>
-                <div class="role">Software Engineer Intern</div>
-                <div class="company">Uber</div>
+                <div class="role">Software Engineering Intern</div>
+                <div class="company"><a href="https://eng.uber.com" target="_blank">Uber</a></div>
                 <div class="period mt-1">May 2025 – July 2025</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
             <span class="project-name">Project Promise</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· General Accounting Platform</span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Designed and built a dynamic contract generation service ensuring microservices adapt smoothly as use cases evolve; automated collection of real-world use cases to guarantee contract-aware integration across backend services.</li>
+              <li>Engineered a dynamic contract generation service to automate use-case collection from the source of truth (ObjectConfig, Flipr, and Kafka) across services.</li>
+              <li>Architected a regression testing framework that keeps integration tests aligned as microservices evolve across new markets.</li>
               <li>Shipped the framework to production and <strong>secured a return full-time offer</strong>.</li>
             </ul>
           </div>
@@ -156,19 +187,18 @@
                 onerror="this.onerror=null; this.src='https://placehold.co/52x52/dbeafe/1e3a8a?text=MSR&font=montserrat';"
               />
               <div>
-                <div class="role">Visiting Researcher</div>
-                <div class="company">Microsoft Research, India</div>
+                <div class="role">Visiting Scholar</div>
+                <div class="company"><a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/" target="_blank">Microsoft Research, India</a></div>
                 <div class="period mt-1">January 2025 – June 2025</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
             <span class="project-name">TAMAS</span>
-            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Tanuja Ganu</span>
-
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Tanuja Ganu · <a href="https://aclanthology.org/2026.acl-long.1442/" target="_blank">Paper</a> · <a href="https://arxiv.org/abs/2511.05269" target="_blank">arXiv</a> · <a href="https://github.com/microsoft/TAMAS" target="_blank">Code</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Curated a benchmark to evaluate robustness of multi-agent LLM systems under adversarial attacks across varied orchestration configurations.</li>
-              <li>Identified vulnerabilities from coordination-based attacks and analyzed trade-offs between security and task completeness across models in multi-agent settings.</li>
+              <li>Co-led curation of a benchmark to evaluate the robustness of multi-agent LLM systems under adversarial coordination and injection-based attacks across three orchestration configurations. Published at ACL Main 2026.</li>
+              <li>Built the tool simulation environment, evaluation pipeline, and benign utility checks; analyzed how centralized orchestrators create single points of failure and how lightweight defenses fall short against coordination-based attacks.</li>
             </ul>
           </div>
         </div>
@@ -184,25 +214,24 @@
                 onerror="this.onerror=null; this.src='https://placehold.co/52x52/e0f2fe/0c4a6e?text=SERC&font=montserrat';"
               />
               <div>
-                <div class="role">Undergraduate Researcher</div>
-                <div class="company">Software Engineering Research Center (SERC), IIIT-Hyderabad</div>
-                <div class="period mt-1">January 2025 – December 2025</div>
-                <!-- <small class="text-muted"></small> -->
+                <div class="role">Research Collaborator</div>
+                <div class="company"><a href="https://serc.iiit.ac.in/" target="_blank">Software Engineering Research Center (SERC), IIIT-Hyderabad</a></div>
+                <div class="period mt-1">January 2025 – July 2026</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
-            <span class="project-name">CALM</span>
-            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Prof. Karthik Vaidhyanathan</span>
+            <span class="project-name">CLEAR</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: <a href="https://karthikvaidhyanathan.com/" target="_blank">Prof. Karthik Vaidhyanathan</a> · <a href="https://aclanthology.org/2026.emnlp-main.21/" target="_blank">Paper</a> · <a href="https://arxiv.org/abs/2510.02810" target="_blank">arXiv</a> · <a href="https://github.com/divyanash911/CLEAR" target="_blank">Code</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Designed a self-adaptive MAPE-K loop to dynamically route user queries across a fleet of domain-specialized SLMs with intelligent request scheduling and memory caching.</li>
-              <li>Reduced overall latency by 40% and energy consumption by 50% while preserving domain-specific task performance compared to single-LLM baselines. Published at SEAMS 2026.</li>
+              <li>Spearheaded a three-stage energy assessment pipeline that overcomes the temporal granularity mismatch in energy measurement through repeated sampling. Published at EMNLP Main 2026.</li>
+              <li>Conducted fine-grained energy analysis of transformer components across model families to isolate the impact of KV cache, hidden dimensions, attention variants, and optimizations on energy consumption.</li>
             </ul>
-            <span class="project-name"><br>CLEAR</span>
-            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: Prof. Karthik Vaidhyanathan</span>
+            <span class="project-name"><br>CALM</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: <a href="https://karthikvaidhyanathan.com/" target="_blank">Prof. Karthik Vaidhyanathan</a> · <a href="https://doi.org/10.1145/3788550.3794880" target="_blank">Paper</a> · <a href="https://arxiv.org/abs/2602.03632" target="_blank">arXiv</a> · <a href="https://github.com/sa4s-serc/CALM" target="_blank">Code</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Developed a three-stage energy assessment pipeline to bypass temporal granularity mismatch using repeated sampling; conducted fine-grained analysis of individual transformer components across model families.</li>
-              <li>Isolated the impact of batch size, KV cache, optimizations, and hidden dimensions on energy consumption across 15 models.</li>
+              <li>Ideated and designed a self-adaptive MAPE-K loop framework with semantic, QoS-aware routing across a fleet of specialized SLMs and an adaptive model cache. Published at SEAMS 2026.</li>
+              <li>Reduced end-to-end latency by about 40% and energy consumption by 50% versus single-LLM baselines, while preserving domain-specific task performance.</li>
             </ul>
           </div>
         </div>
@@ -219,22 +248,56 @@
               />
               <div>
                 <div class="role">Undergraduate Researcher</div>
-                <div class="company">Precog Lab, IIIT-Hyderabad</div>
-                <div class="period mt-1">April 2024 – June 2026</div>
-                <!-- <small class="text-muted">Mentor: Prof. Ponnurangam Kumaraguru</small> -->
+                <div class="company"><a href="https://precog.iiit.ac.in/" target="_blank">Precog Lab, IIIT-Hyderabad</a></div>
+                <div class="period mt-1">April 2024 – August 2026</div>
               </div>
             </div>
           </div>
           <div class="mt-3">
-            <span class="project-name">JUST KIDDIN' <span class="text-muted fw-normal" style="font-size:0.85rem;">· Mentors: Prof. Ugur Kursuncu, Prof. Ponnurangam Kumaraguru</span></span>
+            <span class="project-name">Just KIDDIN'</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentors: Prof. Ugur Kursuncu, <a href="https://www.iiit.ac.in/faculty/ponnurangam-kumaraguru/" target="_blank">Prof. Ponnurangam Kumaraguru</a> · <a href="https://aclanthology.org/2025.findings-acl.1184/" target="_blank">Paper</a> · <a href="https://arxiv.org/abs/2411.12174" target="_blank">arXiv</a> · <a href="https://github.com/SWAN-AI/Knowledge-Infused-Distilled-VLMs" target="_blank">Code</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Built a neurosymbolic framework combining implicit contextual knowledge distilled from larger VLMs with explicit relational semantics from Knowledge Graphs for hate meme detection.</li>
-              <li>Achieved SOTA on HatefulMemes (+10.6% F1) and HarMeme (+6.3% F1) benchmarks. Published at ACL Findings 2025.</li>
+              <li>Designed a neurosymbolic framework for compact VLMs combining knowledge distillation from larger models with infusion of structured knowledge graphs, achieving SOTA on HatefulMemes (+10.6% F1) and HarMeme (+6.3% F1). Published at ACL Findings 2025.</li>
+              <li>Performed ablations on fusion mechanisms and graph-pruning strategies, and isolated the contribution of distillation versus infusion.</li>
             </ul>
-            <span class="project-name d-block mt-3">COBIAS <span class="text-muted fw-normal" style="font-size:0.85rem;">· Mentors: Prof. Manas Gaur, Prof. Ponnurangam Kumaraguru</span></span>
+            <span class="project-name"><br>Subliminal Learning in VLMs</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: <a href="https://www.iiit.ac.in/faculty/ponnurangam-kumaraguru/" target="_blank">Prof. Ponnurangam Kumaraguru</a></span>
             <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
-              <li>Co-developed a testing framework evaluating how contextual variations alter LLM alignment with biased statements; augmented 2,291 benchmark statements to map variance in model behavior.</li>
-              <li>Proved context-free datasets inadequately capture true model bias; demonstrated high alignment with human judgment on contextual reliability. Published at Web Science 2025.</li>
+              <li>Investigated whether a hidden trait in a teacher passes to a student trained on semantically unrelated outputs when the trait comes from images rather than text.</li>
+              <li>Demonstrated that image-induced preference bias and misalignment propagate to the student, though transfer is attenuated relative to text-only LLMs.</li>
+            </ul>
+            <span class="project-name"><br>Hindsight Advantage in Forecasting</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: <a href="https://www.iiit.ac.in/faculty/ponnurangam-kumaraguru/" target="_blank">Prof. Ponnurangam Kumaraguru</a></span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Curated a 1,200-world benchmark of causally chained events, each paired with a time-gated news corpus that withholds future information.</li>
+              <li>Quantified hindsight advantage as the Brier-skill gap between causally available online forecasts and full-hindsight Bayesian posteriors over each chain.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- KAI2, UMBC -->
+        <div class="experience-card">
+          <div class="d-flex align-items-start justify-content-between flex-wrap gap-2">
+            <div class="d-flex align-items-start gap-3">
+              <img
+                src="https://placehold.co/52x52/fef3c7/78350f?text=UMBC&font=montserrat"
+                class="company-logo flex-shrink-0 mt-1"
+                alt="UMBC"
+                onerror="this.onerror=null; this.src='https://placehold.co/52x52/fef3c7/78350f?text=UMBC&font=montserrat';"
+              />
+              <div>
+                <div class="role">Research Collaborator</div>
+                <div class="company"><a href="https://kai2.umbc.edu/" target="_blank">KAI<sup>2</sup> Lab, University of Maryland, Baltimore County</a></div>
+                <div class="period mt-1">May 2024 – December 2024</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span class="project-name">COBIAS</span>
+            <span class="text-muted ms-2" style="font-size:0.85rem;">· Mentor: <a href="https://manasgaur.github.io/" target="_blank">Prof. Manas Gaur</a> · <a href="https://doi.org/10.1145/3717867.3717923" target="_blank">Paper</a> · <a href="https://arxiv.org/abs/2402.14889" target="_blank">arXiv</a> · <a href="https://github.com/priyanshul-govil/COBIAS" target="_blank">Code</a></span>
+            <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+              <li>Co-developed a framework to evaluate the contextual fragility of alignment in stereotypical and biased statements. Published at Web Science 2025.</li>
+              <li>Curated a benchmark mapping variance in model alignment across contexts, showing empirically that context-free datasets inadequately capture true model bias.</li>
             </ul>
           </div>
         </div>
@@ -387,43 +450,58 @@
 
       <!-- ── TEACHING ─────────────────────────────────── -->
       <section id="teaching" class="mb-5">
-        <h2>Teaching</h2>
+        <h2>Teaching Assistant</h2>
 
         <div class="experience-card">
           <div class="d-flex justify-content-between flex-wrap">
             <div>
-              <div class="role">Teaching Assistant — Responsible and Safe AI Systems</div>
-              <small class="text-muted">IIIT-Hyderabad</small>
+              <div class="role"><a href="https://precogatiiit.notion.site/CS7-405-Spring-2026-Responsible-and-Safe-AI-Systems-c643fe6995fb82299109811df26443eb" target="_blank">Responsible and Safe AI Systems</a></div>
+              <small class="text-muted">Instructor: <a href="https://www.iiit.ac.in/faculty/ponnurangam-kumaraguru/" target="_blank">Prof. Ponnurangam Kumaraguru</a> &middot; IIIT-Hyderabad</small>
             </div>
-            <span class="period align-self-start">Spring 2026</span>
+            <span class="period align-self-start">January 2026 – May 2026</span>
           </div>
-          <p class="mt-2 mb-0" style="font-size:0.95rem;">
-            Mentored 5 teams of 4–5 students on semester-wide projects spanning Vision Language Action Models, Agents,
-            and Multi-modal Interpretability. Delivered tutorials on Transformers, Training, RLHF, Probing, and Agents.
-          </p>
+          <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+            <li>Designed and graded assignments on adversarial robustness, interpretability, and explainability.</li>
+            <li>Held tutorials for 70+ students on backpropagation, RLHF, linear probing, and causal mediation analysis.</li>
+            <li>Mentored five teams (20+ students) on research projects covering LLM debate, think-tool agentic interaction, situational awareness, and mechanistic steering for safety behaviour, which led to a <a href="https://openreview.net/forum?id=Ln0yjcSVku" target="_blank">paper at the IJCAI 2026 Safe Physical AI Workshop</a>.</li>
+          </ul>
         </div>
 
         <div class="experience-card">
           <div class="d-flex justify-content-between flex-wrap">
             <div>
-              <div class="role">Teaching Assistant — Algorithm Analysis and Design</div>
-              <small class="text-muted">IIIT-Hyderabad</small>
+              <div class="role">Algorithm Analysis and Design</div>
+              <small class="text-muted">Instructor: <a href="https://www.iiit.ac.in/faculty/kannan-srinathan/" target="_blank">Prof. Kannan Srinathan</a> &middot; IIIT-Hyderabad</small>
             </div>
-            <span class="period align-self-start">Monsoon 2025</span>
+            <span class="period align-self-start">August 2025 – December 2025</span>
           </div>
-          <p class="mt-2 mb-0" style="font-size:0.95rem;">
-            Mentored 6 teams of 5 students on semester-wide projects spanning Graph Colouring, Convex Hull, and
-            Heuristic Search Algorithms. Took tutorials on Dynamic Programming, Complexity Theory, and Graphs.
-          </p>
+          <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+            <li>Mentored six teams (25+ students) on semester-wide projects spanning graph coloring and heuristic search algorithms.</li>
+            <li>Designed course quizzes and held tutorials for 150+ students on dynamic programming and graph reachability.</li>
+          </ul>
         </div>
 
         <div class="experience-card">
           <div class="d-flex justify-content-between flex-wrap">
             <div>
-              <div class="role">Teaching Assistant — Data &amp; Applications &middot; Computer System Organisation</div>
+              <div class="role">Computer Systems Organization</div>
+              <small class="text-muted">Instructors: <a href="https://www.iiit.ac.in/faculty/praveen-paruchuri/" target="_blank">Prof. Praveen Paruchuri</a>, <a href="https://www.iiit.ac.in/faculty/deepak-gangadharan/" target="_blank">Prof. Deepak Gangadharan</a> &middot; IIIT-Hyderabad</small>
+            </div>
+            <span class="period align-self-start">January 2025 – May 2025</span>
+          </div>
+          <ul class="mt-2 mb-0 ps-3" style="font-size:0.95rem;">
+            <li>Conducted hands-on lab sessions for 230+ students covering the fundamentals of assembly-level code.</li>
+            <li>Designed and graded an assignment on low-level assembly programming, and developed a test-case runner to evaluate the efficiency of implementation logic.</li>
+          </ul>
+        </div>
+
+        <div class="experience-card">
+          <div class="d-flex justify-content-between flex-wrap">
+            <div>
+              <div class="role">Data &amp; Applications</div>
               <small class="text-muted">IIIT-Hyderabad</small>
             </div>
-            <span class="period align-self-start">Monsoon 2024 &amp; Spring 2025</span>
+            <span class="period align-self-start">Monsoon 2024</span>
           </div>
         </div>
       </section>
@@ -567,7 +645,7 @@
 
     <footer class="text-center py-3">
       <div class="container">
-        <p class="mb-0">&copy; 2026 Hemang Jain &nbsp;&middot;&nbsp; Updated June 2026</p>
+        <p class="mb-0">&copy; 2026 Hemang Jain &nbsp;&middot;&nbsp; Updated December 2026</p>
       </div>
     </footer>
 
